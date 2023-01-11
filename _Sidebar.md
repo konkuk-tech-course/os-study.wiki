@@ -4,7 +4,9 @@
 - [How to use](https://github.com/konkuk-tech-course/os-study/wiki/How-to-use)
 
 <h2>1기</h2>
+
 - [Home](https://github.com/konkuk-tech-course/os-study/wiki/First_Term_Home)
+
 <details>
   <summary>
     학습내용
