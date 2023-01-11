@@ -6,7 +6,7 @@ os-study.wiki
 │   ├── (주제별 내용 문서 관리 디렉토리) 
 │   │   ├── (사진 파일1) 
 │   │   ├── (사진 파일2)
-│   │   └── First_Term_Home.md (기수별 홈페이지 문서)
+│   │   └── (주제).md (기수별 홈페이지 문서)
 │   │
 │   └── First_Term_Home.md (기수별 홈페이지 문서)
 ├── Home.md (스터디 전체 홈페이지)
@@ -21,10 +21,9 @@ os-study.wiki
     - 디렉토리 이름 형식은 `(기수)기` 입니다. (ex. 1기 → `os-study.wiki/1기`)
 - 각 기수 문서 root 디렉토리 내에 기수별 학습 카테고리를 정리한 홈페이지 만들기
     - 참고 : [1기 Home](https://github.com/konkuk-tech-course/os-study/wiki/First_Term_Home)
-- 각 기수 문서 작업 시에 사용된 이미지를 저장할 디렉토리 만들기
-    - 디렉토리 이름 형식은 `(기수)기` 입니다. (ex. 1기 → `os-study.wiki/images/1기`)
-    - 형식 : `os-study.wiki/images/(기수)기/topic-(목차 내 주제의 순서)`
-    - 예시 : `os-study.wiki/images/1기/topic-1`
+- 각 기수 문서 root 디렉토리 내에 각 주제별 문서 관련 파일들을 관리하는 디렉토리를 만들고 해당 디렉토리에 md 파일 및 사진 파일을 저장하세요.
+  - 사진 파일은 문서 내에서 사용하는 것이 아닌 이후 수정을 위해 저장하는 용도입니다.
+  - 예시 : `os-study.wiki/1기/운영체제에_대한_정의/운영체제에_대한_정의.md`, `os-study.wiki/1기/운영체제에_대한_정의/운OS_Components.png`
 
 <br/>
 <br/>
@@ -41,7 +40,7 @@ os-study.wiki
 <br/>
 
 2. `_Sidebar.md` 수정
-각 기수 별 `<details></details>`에서 
+- 각 기수 별 `<details></details>`에서 
 `<ul></ul>` 내부에 a태그로 본인이 작성한 내용의 페이지 주소를 등록합니다.`<li><a></a></li>`
 ```markdown
 <!-- 여기는 되도록 수정하지 마세요. -->
@@ -66,7 +65,7 @@ os-study.wiki
 <br/>
 
 3. 본인 기수 홈페이지 페이지 수정
-본인이 작성한 내용의 페이지 주소를
+- 본인이 작성한 내용의 페이지 주소를
 목차 내의 해당 주제의 링크로 등록합니다.
 
 ```markdown
@@ -97,4 +96,5 @@ os-study.wiki
 <br/>
 
 ### 비고
-- 만약 내용 정리 파일
+- 사진 삽입은 문서 PUSH 이후, Wiki 플랫폼 내에서 **드래그 앤 드롭**으로 삽입하는 것이 인식이 잘 됩니다.
+  - 만약 파일을 저장하고 싶으면 디렉토리를 새로 파서 저장하세요.
