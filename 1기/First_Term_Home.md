@@ -4,7 +4,7 @@
 
 # 학습 키워드
 - 목차
-    - [운영체제의 대한 정의]()
+    - [운영체제의 대한 정의](https://github.com/konkuk-tech-course/os-study/wiki/%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C%EC%97%90_%EB%8C%80%ED%95%9C_%EC%A0%95%EC%9D%98)
     - [프로세스와 스레드의 차이]()
     - [프로세스의 주소 공간]()
     - [인터럽트]()
