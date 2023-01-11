@@ -1,7 +1,7 @@
 <h1>네트워크 스터디</h1>
 
 - [Home](https://github.com/konkuk-tech-course/os-study/wiki)
-- [How to use](https://github.com/konkuk-tech-course/os-study/wiki)
+- [How to use](https://github.com/konkuk-tech-course/os-study/wiki/How-to-use)
 
 <h2>1기</h2>
 <details>
